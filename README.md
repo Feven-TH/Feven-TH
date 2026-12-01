@@ -1,7 +1,7 @@
 ## Hi, I'm Feven 👋
 
 Backend developer & AI/ML enthusiast passionate about building scalable systems and intelligent applications.  
-🎓 4th-year Software Engineering student at Addis Ababa University (AAU)  
+🎓 5th-year Software Engineering student at Addis Ababa University (AAU)  
 
 🌱 Currently exploring AI/ML projects and enhancing backend skills.  
 
